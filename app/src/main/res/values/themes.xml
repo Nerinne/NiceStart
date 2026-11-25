@@ -5,5 +5,13 @@
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
-    <style name="Theme.NiceStart" parent="Base.Theme.NiceStart" />
+    <style name="Theme.NiceStart.ActionBar" parent="Theme.Material3.DayNight" >
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="actionBarStyle">@style/TransparentActionBar</item>
+    </style>
+
+    <style name="TransparentActionBar">
+        <item name="background">@android:color/transparent</item>
+        <item name="android:elevation">0dp</item>
+    </style>
 </resources>

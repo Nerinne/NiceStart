@@ -8,6 +8,15 @@
     android:layout_height="match_parent"
     tools:context=".Signup">
 
+    <ImageView
+        android:id="@+id/oru"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.5"
+        android:src="@drawable/oru"
+        app:layout_constraintStart_toStartOf="@id/guideline3"
+        app:layout_constraintTop_toTopOf="parent" />
+
 <ImageView
     android:id="@+id/star"
     android:layout_width="80dp"
@@ -19,6 +28,17 @@
     app:layout_constraintEnd_toEndOf="parent"
     app:layout_constraintTop_toTopOf="parent"
     />
+<ImageView
+        android:id="@+id/doreja"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="48dp"
+
+        android:src="@drawable/ic_star"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
 
 <com.google.android.material.textfield.TextInputLayout
     android:id="@+id/signup_user"
@@ -73,7 +93,7 @@
     </com.google.android.material.textfield.TextInputLayout>
 
 <Button
-    android:id="@+id/signup2"
+    android:id="@+id/Boton_signup2"
     app:layout_constraintStart_toStartOf="@id/guideline1"
     app:layout_constraintEnd_toEndOf="@id/guideline2"
     app:layout_constraintTop_toBottomOf="@id/signup_correo"
@@ -81,22 +101,20 @@
     style="@style/Signup2" />
 
 <Button
-    android:id="@+id/signup_cancel"
-    android:layout_width="0dp"
-    android:layout_height="wrap_content"
+    android:id="@+id/Boton_signup_cancel"
+    android:onClick="openLogin"
     app:layout_constraintStart_toStartOf="@id/guideline1"
     app:layout_constraintEnd_toEndOf="@id/guideline2"
-    app:layout_constraintTop_toBottomOf="@id/signup2"
+    app:layout_constraintTop_toBottomOf="@id/Boton_signup2"
     android:text="CANCEL"
-    android:backgroundTint="@color/DoreJa1"
-    />
+    style="@style/Cancel" />
 
 <androidx.constraintlayout.widget.Guideline
     android:id="@+id/guideline1"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    app:layout_constraintGuide_percent="0.2"
+    app:layout_constraintGuide_percent="0.25"
     />
 
 <androidx.constraintlayout.widget.Guideline
@@ -104,7 +122,15 @@
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    app:layout_constraintGuide_percent="0.8"
+    app:layout_constraintGuide_percent="0.75"
     />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5"
+        />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

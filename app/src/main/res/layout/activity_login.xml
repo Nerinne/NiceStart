@@ -2,11 +2,22 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    android:id="@+id/login"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".MainActivity">
+    tools:context=".Login">
+
+    <ImageView
+        android:id="@+id/DJ"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.5"
+        android:src="@drawable/doreja_fondo"
+        app:layout_constraintEnd_toEndOf="@id/guideline1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
 
     <ImageView
         android:id="@+id/star"
@@ -64,18 +75,19 @@
         app:layout_constraintEnd_toEndOf="@id/guideline2"
         app:layout_constraintTop_toBottomOf="@id/pw"
         android:text="LOGIN"
-        android:backgroundTint="@color/DoreJa1"
+        style="@style/Signup2"
         />
 
     <Button
         android:id="@+id/Button_signup1"
+        android:onClick="openSignup"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         app:layout_constraintStart_toStartOf="@id/guideline1"
         app:layout_constraintEnd_toEndOf="@id/guideline2"
         app:layout_constraintTop_toBottomOf="@id/Button_login"
         android:text="SIGNUP"
-        android:backgroundTint="@color/DoreJa1"
+        style="@style/Cancel"
         />
 
     <androidx.constraintlayout.widget.Guideline
@@ -83,7 +95,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        app:layout_constraintGuide_percent="0.2"
+        app:layout_constraintGuide_percent="0.25"
         />
 
     <androidx.constraintlayout.widget.Guideline
@@ -91,7 +103,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        app:layout_constraintGuide_percent="0.8"
+        app:layout_constraintGuide_percent="0.75"
         />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
