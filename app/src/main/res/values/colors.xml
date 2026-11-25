@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="miku">#33CCBB</color>
+    <color name="DoreJa1">#332D1F</color>
+    <color name="Doreja2">#E6E08A</color>
+    <color name="Doreja3">#AD4646</color>
+
+</resources>
