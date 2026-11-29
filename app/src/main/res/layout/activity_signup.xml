@@ -94,6 +94,9 @@
 
 <Button
     android:id="@+id/Boton_signup2"
+    android:layout_marginTop="40dp"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
     app:layout_constraintStart_toStartOf="@id/guideline1"
     app:layout_constraintEnd_toEndOf="@id/guideline2"
     app:layout_constraintTop_toBottomOf="@id/signup_correo"
@@ -103,6 +106,9 @@
 <Button
     android:id="@+id/Boton_signup_cancel"
     android:onClick="openLogin"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
     app:layout_constraintStart_toStartOf="@id/guideline1"
     app:layout_constraintEnd_toEndOf="@id/guideline2"
     app:layout_constraintTop_toBottomOf="@id/Boton_signup2"

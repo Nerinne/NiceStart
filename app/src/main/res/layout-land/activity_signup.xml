@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/signup"
+    android:layout_width="match_parent"
+    android:background="@drawable/gradient"
+    android:layout_height="match_parent"
+    tools:context=".Signup">
+
+    <ImageView
+        android:id="@+id/Oru"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.5"
+        android:src="@drawable/oru"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline1"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <ImageView
+        android:id="@+id/DJ"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.5"
+        android:src="@drawable/doreja_fondo"
+        android:layout_marginStart="32.dp"
+        app:layout_constraintStart_toStartOf="@id/guideline1"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <ImageView
+        android:id="@+id/star"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+
+        android:src="@drawable/ic_star"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+<com.google.android.material.textfield.TextInputLayout
+    android:id="@+id/signup_user"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    app:layout_constraintStart_toStartOf="@id/guideline1"
+    app:layout_constraintEnd_toEndOf="@id/guideline2"
+    app:layout_constraintTop_toBottomOf="@id/star">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:alpha="0.7"
+        android:hint="Username"
+        />
+</com.google.android.material.textfield.TextInputLayout>
+
+<com.google.android.material.textfield.TextInputLayout
+    android:id="@+id/signup_pw"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    app:layout_constraintStart_toStartOf="@id/guideline1"
+    app:layout_constraintEnd_toEndOf="@id/guideline2"
+    app:layout_constraintTop_toBottomOf="@id/signup_user">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:alpha="0.7"
+        android:hint="Password"
+        />
+</com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/signup_correo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/guideline1"
+        app:layout_constraintEnd_toEndOf="@id/guideline2"
+        app:layout_constraintTop_toBottomOf="@id/signup_pw">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:alpha="0.7"
+            android:hint="Correo"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+<Button
+    android:id="@+id/Boton_signup2"
+    android:layout_marginTop="16dp"
+    app:layout_constraintStart_toStartOf="@id/guideline1"
+    app:layout_constraintEnd_toEndOf="@id/guideline2"
+    app:layout_constraintTop_toBottomOf="@id/signup_correo"
+    android:text="SIGNUP"
+    style="@style/Signup2" />
+
+<Button
+    android:id="@+id/Boton_signup_cancel"
+    android:onClick="openLogin"
+    app:layout_constraintStart_toStartOf="@id/guideline1"
+    app:layout_constraintEnd_toEndOf="@id/guideline2"
+    app:layout_constraintTop_toBottomOf="@id/Boton_signup2"
+    android:text="CANCEL"
+    style="@style/Cancel" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.30"
+        />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.7"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
